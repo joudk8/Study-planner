@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:"Segoe UI",sans-serif;
+    background:linear-gradient(135deg,#ffeef8,#f3e8ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:450px;
+    background:rgba(255,255,255,.85);
+    padding:35px;
+    border-radius:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+    text-align:center;
+}
+
+h1{
+    color:#db2777;
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+p{
+    color:#777;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:16px;
+    font-size:16px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    outline:none;
+}
+
+button{
+    width:100%;
+    margin-top:15px;
+    padding:15px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg,#ff4fa3,#7c3aed);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+#taskList{
+    margin-top:20px;
+}
+
+.task-card{
+    width:100%;
+    min-height:70px;
+    background:white;
+    margin-bottom:15px;
+    padding:18px 20px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.task-card:hover{
+    transform:translateY(-3px);
+}
+
+.task-card span{
+    flex:1;
+    text-align:left;
+    font-size:18px;
+}
+
+.delete-btn{
+    width:auto;
+    margin:0;
+    padding:10px 12px;
+    background:#ff4d6d;
+    border:none;
+    border-radius:12px;
+    color:white;
+    cursor:pointer;
+}
+
+.completed{
+    color:gray;
+    text-decoration:line-through;
+}
+.stats {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    flex: 1;
+    background: white;
+    padding: 12px;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0,0,0,.07);
+}
+
+.stat-box p {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.stat-box h2 {
+    color: #db2777;
+    font-size: 24px;
+}
